@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة أحمد فؤاد</title>
+<meta name="description" content="كل شروحات المحاضرات والسكاشن في مكان واحد، مقسمة بالمواد.">
+<meta property="og:title" content="مكتبة أحمد فؤاد">
+<meta property="og:image" content="2-hero.jpg">
+<style>
+:root{--ink:#f6edd8;--ink2:#c9bd9c;--gold:#f0c86e;--gold2:#b8862b;--navy:#0a1428;--line:rgba(240,200,110,.28)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#17305a 0%,#0a1428 60%,#060d1b 100%) fixed;min-height:100vh;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto}
+.hero{background:url(2-hero.jpg) center/cover;min-height:300px}
+.shade{min-height:300px;padding:28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;background:linear-gradient(0deg,rgba(8,20,38,.95) 0%,rgba(8,20,38,.55) 55%,rgba(8,20,38,.1) 100%)}
+.badge{align-self:flex-start;font-size:12px;letter-spacing:.06em;padding:4px 12px;border:1px solid rgba(240,200,110,.8);border-radius:999px;color:var(--gold);background:rgba(0,0,0,.25);direction:ltr}
+h1{margin:0;font-size:38px;line-height:1.3;font-weight:600}
+.sub{margin:0;color:rgba(255,255,255,.85)}
+.stats{display:flex;gap:20px;color:var(--gold)}.stats b{font-size:20px;margin-inline-end:4px}
+main{padding:24px}
+h2.t{font-size:26px;margin:16px 0 4px;font-weight:600}
+.intro{color:var(--ink2);margin:0 0 16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;margin-bottom:12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);border-color:var(--gold);font-weight:600}
+.tab:focus-visible{outline:2px solid #73a89a;outline-offset:2px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:24px}
+@media(min-width:768px){.grid{grid-template-columns:1fr 1fr}.grid.one{grid-template-columns:1fr}.shade{padding:36px}h1{font-size:46px}main{padding:36px}}
+.subj{border:1px solid var(--line);border-radius:16px;padding:16px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.head{display:flex;align-items:center;gap:12px}
+.num{flex:none;width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:700}
+.names{flex:1;min-width:0}
+.name{margin:0;font-size:18px;font-weight:600;line-height:1.4;direction:ltr;text-align:start}
+.code{color:var(--ink2);font-size:12px;direction:ltr;text-align:start}
+.count{color:var(--gold);font-size:12px;padding:2px 10px;border-radius:999px;background:rgba(240,200,110,.12)}
+.empty{margin:12px 0 0;color:var(--ink2);padding:10px 14px;border:1px dashed var(--line);border-radius:12px}
+.part{margin-top:12px;padding-top:12px;border-top:1px solid rgba(240,200,110,.22)}
+.phead{display:flex;align-items:center;justify-content:space-between}
+.pname{font-weight:600;color:var(--gold)}
+.card{display:flex;flex-direction:column;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin-top:8px;background:rgba(255,255,255,.05)}
+.card strong{direction:ltr;text-align:start;display:block}
+.detail{color:var(--ink2);font-size:13px;direction:ltr;text-align:start}
+.slides{color:var(--gold);font-size:12px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:6px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+footer{padding:24px;color:var(--ink2);direction:ltr;text-align:start}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><div class="shade">
+<span class="badge">Created By Ahmed Fouad</span>
+<h1>مكتبة أحمد فؤاد</h1>
+<p class="sub">كل شروحات المحاضرات والسكاشن في مكان واحد، مقسمة بالمواد.</p>
+<div class="stats"><span><b id="nsub">0</b> مواد</span><span><b id="nfiles">0</b> ملفات</span></div>
+</div></div>
+<main>
+<h2 class="t">المواد</h2>
+<p class="intro">اختار المادة وحمّل الملف اللي عايزه. أي ملف جديد بيتضاف تحت مادته.</p>
+<div class="tabs" role="tablist" aria-label="المواد" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</main>
+<footer>Created By Ahmed Fouad</footer>
+</div>
+<script>
+var PARTS=[{id:"lectures",name:"المحاضرات"},{id:"section",name:"السكشن"}];
+var SUBJECTS=[
+{id:"math",name:"Mathematics",short:"Mathematics",code:"AHST 102"},
+{id:"infection",name:"Infection Control & Occupational Safety",short:"Infection Control",code:"AHST 116"},
+{id:"quality",name:"Introduction to Quality",short:"Quality",code:"EPNU 106"},
+{id:"chem",name:"General Chemistry",short:"Chemistry",code:"AHST 105",parts:PARTS},
+{id:"anatomy",name:"General Anatomy & Histology for Technologists",short:"Anatomy & Histology",code:"AHST 111"},
+{id:"physics",name:"Basic Physics",short:"Physics",code:"AHST 101",parts:PARTS},
+{id:"mechanics",name:"Mechanics",short:"Mechanics",code:"AHST 104"},
+{id:"rights",name:"Human Rights",short:"Human Rights",code:"EPNU 107"}
+];
+var FILES=[
+{id:"anatomy-l1",subject:"anatomy",title:"Lecture 1: The Urinary System (Kidneys & Nephron)",detail:"Anatomy atlas-style study deck: kidney, nephron, ADH, RAAS, quiz",slides:30,url:"3-Anatomy_Lecture1_Urinary_System.pptx",file:"Anatomy_Lecture1_Urinary_System.pptx"}
+];
+var sel="all";
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function card(f){var d=el("div","card"),b=el("div");b.appendChild(el("strong","",f.title));b.appendChild(el("div","detail",f.detail));b.appendChild(el("div","slides",f.slides+" سلايد"));d.appendChild(b);var a=el("a","btn","تحميل");a.href=f.url;a.setAttribute("download",f.file||"");d.appendChild(a);return d}
+function render(){
+ document.getElementById("nsub").textContent=SUBJECTS.length;
+ document.getElementById("nfiles").textContent=FILES.length;
+ var tabs=document.getElementById("tabs");tabs.innerHTML="";
+ [{id:"all",short:"الكل"}].concat(SUBJECTS).forEach(function(s){var b=el("button","tab",s.short);b.type="button";b.setAttribute("role","tab");b.setAttribute("aria-selected",String(sel===s.id));b.onclick=function(){sel=s.id;render()};tabs.appendChild(b)});
+ var g=document.getElementById("grid");g.innerHTML="";g.className=sel==="all"?"grid":"grid one";
+ SUBJECTS.forEach(function(s,i){
+  if(sel!=="all"&&sel!==s.id)return;
+  var items=FILES.filter(function(f){return f.subject===s.id});
+  var sec=el("section","subj"),h=el("div","head");
+  h.appendChild(el("span","num",String(i+1)));
+  var n=el("div","names");n.appendChild(el("h3","name",s.name));n.appendChild(el("div","code",s.code));h.appendChild(n);
+  h.appendChild(el("span","count",items.length?items.length+" ملف":"فاضي"));sec.appendChild(h);
+  if(s.parts){s.parts.forEach(function(p){var sub=items.filter(function(f){return f.part===p.id});var pd=el("div","part"),ph=el("div","phead");ph.appendChild(el("span","pname",p.name));ph.appendChild(el("span","count",sub.length?sub.length+" ملف":"فاضي"));pd.appendChild(ph);if(!sub.length)pd.appendChild(el("p","empty","جاهز لأول ملف."));sub.forEach(function(f){pd.appendChild(card(f))});sec.appendChild(pd)})}
+  else if(!items.length)sec.appendChild(el("p","empty","جاهز لأول ملف."));
+  else items.forEach(function(f){sec.appendChild(card(f))});
+  g.appendChild(sec)});
+}
+render();
+</script>
+</body>
+</html>
