@@ -69,7 +69,7 @@ footer{padding:24px;color:var(--ink2);direction:ltr;text-align:start}
 var PARTS=[{id:"lectures",name:"المحاضرات"},{id:"section",name:"السكشن"}];
 var SUBJECTS=[
 {id:"math",name:"Mathematics",short:"Mathematics",code:"AHST 102"},
-{id:"infection",name:"Infection Control & Occupational Safety",short:"Infection Control",code:"AHST 116"},
+{id:"infection",name:"Infection Control & Occupational Safety",short:"Infection Control",code:"AHST 116",parts:PARTS},
 {id:"quality",name:"Introduction to Quality",short:"Quality",code:"EPNU 106",parts:PARTS},
 {id:"chem",name:"General Chemistry",short:"Chemistry",code:"AHST 105",parts:PARTS},
 {id:"anatomy",name:"General Anatomy & Histology for Technologists",short:"Anatomy & Histology",code:"AHST 111",parts:PARTS},
@@ -101,7 +101,8 @@ var FILES=[
 {id:"rights-l4",subject:"rights",part:"lectures",title:"Lecture 4: Human Rights",detail:"Captain Dignity: fundamental rights and freedoms, life, dignity, liberty, expression, equality, fair trial, economic rights, quizzes and review",slides:49,url:"1-HumanRights_Lecture4_Comic.pptx",file:"HumanRights_Lecture4_Comic.pptx"},
 {id:"rights-l6",subject:"rights",part:"lectures",title:"Lecture 6: Human Rights",detail:"The Protection Board Game: Human Rights Council, UPR, OHCHR, treaty bodies, special rapporteurs, complaints, fact-finding, ICC, quizzes and review",slides:52,url:"1-HumanRights_Lecture6_Board.pptx",file:"HumanRights_Lecture6_Board.pptx"},
 {id:"rights-l7",subject:"rights",part:"lectures",title:"Lecture 7: Human Rights",detail:"The Rescue Lighthouse: definition and four types of violations, causes, national, international and individual response levels, quizzes and review",slides:52,url:"1-HumanRights_Lecture7_Lighthouse.pptx",file:"HumanRights_Lecture7_Lighthouse.pptx"},
-{id:"rights-l8",subject:"rights",part:"lectures",title:"Lecture 8: Human Rights",detail:"Rights OS: technology, privacy, AI bias, refugees, security vs freedom, corporations, awareness, governments, civil society, rights and duties, quizzes and review",slides:42,url:"1-HumanRights_Lecture8_App.pptx",file:"HumanRights_Lecture8_App.pptx"}
+{id:"rights-l8",subject:"rights",part:"lectures",title:"Lecture 8: Human Rights",detail:"Rights OS: technology, privacy, AI bias, refugees, security vs freedom, corporations, awareness, governments, civil society, rights and duties, quizzes and review",slides:42,url:"1-HumanRights_Lecture8_App.pptx",file:"HumanRights_Lecture8_App.pptx"},
+{id:"infection-l1",subject:"infection",part:"lectures",title:"Lecture 1: Infection Control",detail:"Defend the Castle: IPC definition and aims, basic measures, the six links of the chain of infection, modes of transmission, quizzes and review",slides:37,url:"1-InfectionControl_Lecture1_Castle.pptx",file:"InfectionControl_Lecture1_Castle.pptx"}
 ];
 var sel="all";
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
