@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة أحمد فؤاد</title>
+<meta name="description" content="كل شروحات المحاضرات والسكاشن في مكان واحد، مقسمة بالمواد.">
+<meta property="og:title" content="مكتبة أحمد فؤاد">
+<meta property="og:image" content="2-hero.jpg">
+<style>
+:root{--ink:#f6edd8;--ink2:#c9bd9c;--gold:#f0c86e;--gold2:#b8862b;--navy:#0a1428;--line:rgba(240,200,110,.28)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,-apple-system,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#17305a 0%,#0a1428 60%,#060d1b 100%) fixed;min-height:100vh;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto}
+.hero{background:url(2-hero.jpg) center/cover;min-height:300px}
+.shade{min-height:300px;padding:28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;background:linear-gradient(0deg,rgba(8,20,38,.95) 0%,rgba(8,20,38,.55) 55%,rgba(8,20,38,.1) 100%)}
+.badge{align-self:flex-start;font-size:12px;letter-spacing:.06em;padding:4px 12px;border:1px solid rgba(240,200,110,.8);border-radius:999px;color:var(--gold);background:rgba(0,0,0,.25);direction:ltr}
+h1{margin:0;font-size:38px;line-height:1.3;font-weight:600}
+.sub{margin:0;color:rgba(255,255,255,.85)}
+.stats{display:flex;gap:20px;color:var(--gold)}.stats b{font-size:20px;margin-inline-end:4px}
+main{padding:24px}
+h2.t{font-size:26px;margin:16px 0 4px;font-weight:600}
+.intro{color:var(--ink2);margin:0 0 16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;margin-bottom:12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);border-color:var(--gold);font-weight:600}
+.tab:focus-visible{outline:2px solid #73a89a;outline-offset:2px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:24px}
+@media(min-width:768px){.grid{grid-template-columns:1fr 1fr}.grid.one{grid-template-columns:1fr}.shade{padding:36px}h1{font-size:46px}main{padding:36px}}
+.subj{border:1px solid var(--line);border-radius:16px;padding:16px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.head{display:flex;align-items:center;gap:12px}
+.num{flex:none;width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:700}
+.names{flex:1;min-width:0}
+.name{margin:0;font-size:18px;font-weight:600;line-height:1.4;direction:ltr;text-align:start}
+.code{color:var(--ink2);font-size:12px;direction:ltr;text-align:start}
+.count{color:var(--gold);font-size:12px;padding:2px 10px;border-radius:999px;background:rgba(240,200,110,.12)}
+.empty{margin:12px 0 0;color:var(--ink2);padding:10px 14px;border:1px dashed var(--line);border-radius:12px}
+.part{margin-top:12px;padding-top:12px;border-top:1px solid rgba(240,200,110,.22)}
+.phead{display:flex;align-items:center;justify-content:space-between}
+.pname{font-weight:600;color:var(--gold)}
+.card{display:flex;flex-direction:column;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin-top:8px;background:rgba(255,255,255,.05)}
+.card strong{direction:ltr;text-align:start;display:block}
+.detail{color:var(--ink2);font-size:13px;direction:ltr;text-align:start}
+.slides{color:var(--gold);font-size:12px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:6px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+footer{padding:24px;color:var(--ink2);direction:ltr;text-align:start}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><div class="shade">
+<span class="badge">Created By Ahmed Fouad</span>
+<h1>مكتبة أحمد فؤاد</h1>
+<p class="sub">كل شروحات المحاضرات والسكاشن في مكان واحد، مقسمة بالمواد.</p>
+<div class="stats"><span><b id="nsub">0</b> مواد</span><span><b id="nfiles">0</b> ملفات</span></div>
+</div></div>
+<main>
+<h2 class="t">المواد</h2>
+<p class="intro">اختار المادة وحمّل الملف اللي عايزه. أي ملف جديد بيتضاف تحت مادته.</p>
+<div class="tabs" role="tablist" aria-label="المواد" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</main>
+<footer>Created By Ahmed Fouad</footer>
+</div>
+<script>
+var PARTS=[{id:"lectures",name:"المحاضرات"},{id:"section",name:"السكشن"}];
+var SUBJECTS=[
+{id:"math",name:"Mathematics",short:"Mathematics",code:"AHST 102"},
+{id:"infection",name:"Infection Control & Occupational Safety",short:"Infection Control",code:"AHST 116",parts:PARTS},
+{id:"quality",name:"Introduction to Quality",short:"Quality",code:"EPNU 106",parts:PARTS},
+{id:"chem",name:"General Chemistry",short:"Chemistry",code:"AHST 105",parts:[{id:"lectures",name:"المحاضرات"},{id:"section",name:"السكشن"},{id:"questions",name:"الأسئلة"}]},
+{id:"anatomy",name:"General Anatomy & Histology for Technologists",short:"Anatomy & Histology",code:"AHST 111",parts:PARTS},
+{id:"physics",name:"Basic Physics",short:"Physics",code:"AHST 101",parts:PARTS},
+{id:"mechanics",name:"Mechanics",short:"Mechanics",code:"AHST 104"},
+{id:"rights",name:"Human Rights",short:"Human Rights",code:"EPNU 107",parts:PARTS}
+];
+var FILES=[
+{id:"anatomy-l1",subject:"anatomy",part:"lectures",title:"Lecture 1: The Urinary System (Kidneys & Nephron)",detail:"Anatomy atlas-style study deck: kidney, nephron, ADH, RAAS, quiz",slides:30,url:"3-Anatomy_Lecture1_Urinary_System.pptx",file:"Anatomy_Lecture1_Urinary_System.pptx"},
+{id:"anatomy-l2",subject:"anatomy",part:"lectures",title:"Lecture 2: The Stomach",detail:"Location, parts, wall layers, gastric cells and functions",slides:29,url:"1-Anatomy_Lecture2_Stomach.pptx",file:"Anatomy_Lecture2_Stomach.pptx"},
+{id:"anatomy-l3",subject:"anatomy",part:"lectures",title:"Lecture 3: The Pancreas",detail:"Pancreas anatomy, enzymes, insulin vs glucagon, 5-question quiz, cartoon style",slides:31,url:"1-Anatomy_Lecture3_Pancreas.pptx",file:"Anatomy_Lecture3_Pancreas.pptx"},
+{id:"anatomy-l4",subject:"anatomy",part:"lectures",title:"Lecture 4: Liver & Intestines",detail:"Liver, small and large intestine, wall layers, comparison table, 5-question quiz, cartoon style",slides:29,url:"1-Anatomy_Lecture4_Liver_Intestines.pptx",file:"Anatomy_Lecture4_Liver_Intestines.pptx"},
+{id:"anatomy-l7",subject:"anatomy",part:"lectures",title:"Lecture 7: Skeletal System (Bone Voyage)",detail:"Skeleton, ribs, vertebral column, limbs, pelvis, 8-question quiz",slides:31,url:"1-Anatomy_Lecture7_Skeletal_System.pptx",file:"Anatomy_Lecture7_Skeletal_System.pptx"},
+{id:"anatomy-s1",subject:"anatomy",part:"section",title:"Section 1: Circulatory System & Role of Blood Vessels",detail:"Heart, blood and vessels; arteries, capillaries, veins; arm veins and the median cubital vein; 3 quizzes",slides:28,url:"5-Anatomy_Section1_Circulatory.pptx",file:"Anatomy_Section1_Circulatory.pptx"},
+{id:"anatomy-s2",subject:"anatomy",part:"section",title:"Section 2: Blood Sampling (Phlebotomy) & Superficial Veins of the Arm",detail:"Blood sampling tools, the 10 steps, needle angle, arm veins, quizzes",slides:34,url:"6-Anatomy_Section2_Blood_Sampling.pptx",file:"Anatomy_Section2_Blood_Sampling.pptx"},
+{id:"anatomy-s3",subject:"anatomy",part:"section",title:"Section 3: Histology & The Light Microscope",detail:"Histology basics and how the light microscope works",slides:40,url:"7-Anatomy_Section3_Histology_Microscope.pptx",file:"Anatomy_Section3_Histology_Microscope.pptx"},
+{id:"anatomy-s4",subject:"anatomy",part:"section",title:"Section 4: The Aorta",detail:"The aorta: parts, branches and structure",slides:52,url:"8-Anatomy_Section4_Aorta.pptx",file:"Anatomy_Section4_Aorta.pptx"},
+{id:"quality-l1",subject:"quality",part:"lectures",title:"Lecture 1: Quality",detail:"The Quality Studio show: course specs, what quality means, pioneers (Deming, Crosby, Feigenbaum, Juran), PDCA, quizzes and review",slides:51,url:"2-Quality_Lecture1_Studio.pptx",file:"Quality_Lecture1_Studio.pptx"},
+{id:"quality-l2",subject:"quality",part:"lectures",title:"Lecture 2: Quality",detail:"The Pioneers Museum: Deming, Juran, Crosby, Feigenbaum, Shewhart, Ishikawa, PDCA, fishbone, quizzes and review",slides:53,url:"4-Quality_Lecture2_Museum.pptx",file:"Quality_Lecture2_Museum.pptx"},
+{id:"quality-l3",subject:"quality",part:"lectures",title:"Lecture 3: Quality",detail:"The Quality Planet Mission: definitions, the 7 dimensions, TQM, principles, quality policy, glossary, quizzes and review",slides:59,url:"1-Quality_Lecture3_Space.pptx",file:"Quality_Lecture3_Space.pptx"},
+{id:"quality-l4",subject:"quality",part:"lectures",title:"Lecture 4: Quality",detail:"The Self-Study Clinic: self-evaluation, goals, SWOT, data tools, methodology, quizzes and review",slides:46,url:"1-Quality_Lecture4_Clinic.pptx",file:"Quality_Lecture4_Clinic.pptx"},
+{id:"quality-l5",subject:"quality",part:"lectures",title:"Lecture 5: Quality",detail:"The Self-Study Construction Site: self-study definition, goals, SWOT, data tools, institutional and educational standards, quizzes and review",slides:41,url:"1-Quality_Lecture5_Construction.pptx",file:"Quality_Lecture5_Construction.pptx"},
+{id:"quality-l6",subject:"quality",part:"lectures",title:"Lecture 6: Quality",detail:"The Standards Cup Final: institutional accreditation standards, capacity and effectiveness, quizzes and review",slides:43,url:"1-Quality_Lecture6_Football.pptx",file:"Quality_Lecture6_Football.pptx"},
+{id:"quality-l7",subject:"quality",part:"lectures",title:"Lecture 7: Quality",detail:"The Strategic Planning Quest: planning as a system, inputs, processes, outputs, internal and external variables, quizzes and review",slides:41,url:"1-Quality_Lecture7_Arcade.pptx",file:"Quality_Lecture7_Arcade.pptx"},
+{id:"quality-l8",subject:"quality",part:"lectures",title:"Lecture 8: Quality",detail:"The Case File: strategic planning process, SWOT, internal and external environment analysis, quizzes and review",slides:50,url:"1-Quality_Lecture8_CaseFile.pptx",file:"Quality_Lecture8_CaseFile.pptx"},
+{id:"rights-l1",subject:"rights",part:"lectures",title:"Lecture 1: Human Rights",detail:"The Dignity Passport: concept, characteristics, origins, two generations of rights, quizzes and review",slides:41,url:"1-HumanRights_Lecture1_Passport.pptx",file:"HumanRights_Lecture1_Passport.pptx"},
+{id:"rights-l2",subject:"rights",part:"lectures",title:"Lecture 2: Human Rights",detail:"The Declaration Tower: the Universal Declaration, the International Bill of Rights, the civil and political covenant, quizzes and review",slides:38,url:"1-HumanRights_Lecture2_Tower.pptx",file:"HumanRights_Lecture2_Tower.pptx"},
+{id:"rights-l3",subject:"rights",part:"lectures",title:"Lecture 3: Human Rights",detail:"The Dignity Garden: economic, social and cultural rights, progressive realization, CEDAW, CRC, CAT, quizzes and review",slides:37,url:"1-HumanRights_Lecture3_Garden.pptx",file:"HumanRights_Lecture3_Garden.pptx"},
+{id:"rights-l4",subject:"rights",part:"lectures",title:"Lecture 4: Human Rights",detail:"Captain Dignity: fundamental rights and freedoms, life, dignity, liberty, expression, equality, fair trial, economic rights, quizzes and review",slides:49,url:"1-HumanRights_Lecture4_Comic.pptx",file:"HumanRights_Lecture4_Comic.pptx"},
+{id:"rights-l6",subject:"rights",part:"lectures",title:"Lecture 6: Human Rights",detail:"The Protection Board Game: Human Rights Council, UPR, OHCHR, treaty bodies, special rapporteurs, complaints, fact-finding, ICC, quizzes and review",slides:52,url:"1-HumanRights_Lecture6_Board.pptx",file:"HumanRights_Lecture6_Board.pptx"},
+{id:"rights-l7",subject:"rights",part:"lectures",title:"Lecture 7: Human Rights",detail:"The Rescue Lighthouse: definition and four types of violations, causes, national, international and individual response levels, quizzes and review",slides:52,url:"1-HumanRights_Lecture7_Lighthouse.pptx",file:"HumanRights_Lecture7_Lighthouse.pptx"},
+{id:"rights-l8",subject:"rights",part:"lectures",title:"Lecture 8: Human Rights",detail:"Rights OS: technology, privacy, AI bias, refugees, security vs freedom, corporations, awareness, governments, civil society, rights and duties, quizzes and review",slides:42,url:"1-HumanRights_Lecture8_App.pptx",file:"HumanRights_Lecture8_App.pptx"},
+{id:"infection-l1",subject:"infection",part:"lectures",title:"Lecture 1: Infection Control",detail:"Defend the Castle: IPC definition and aims, basic measures, the six links of the chain of infection, modes of transmission, quizzes and review",slides:47,url:"2-InfectionControl_Lecture1_Castle.pptx",file:"InfectionControl_Lecture1_Castle.pptx"},
+{id:"infection-l2",subject:"infection",part:"lectures",title:"Lecture 2: Infection Control",detail:"Deep Dive: standard precautions, hand hygiene, PPE, safe injections, cleaning, disinfection, sterilization, waste, quizzes and review",slides:55,url:"1-InfectionControl_Lecture2_Dive.pptx",file:"InfectionControl_Lecture2_Dive.pptx"},
+{id:"infection-l3",subject:"infection",part:"lectures",title:"Lecture 3: Infection Control",detail:"Isolation Airport: transmission-based precautions, contact, droplet and airborne gates, PPE, quizzes and review",slides:40,url:"1-InfectionControl_Lecture3_Flight.pptx",file:"InfectionControl_Lecture3_Flight.pptx"},
+{id:"infection-l5",subject:"infection",part:"lectures",title:"Lecture 5: Infection Control",detail:"Summit Climb: healthcare-associated infections, CAUTI, CLABSI, SSI, HAP, prevention, quizzes and review",slides:48,url:"1-InfectionControl_Lecture5_Summit.pptx",file:"InfectionControl_Lecture5_Summit.pptx"},
+{id:"infection-l6",subject:"infection",part:"lectures",title:"Lecture 6: Infection Control",detail:"Lab Lockdown: basic microbiology, laboratory biosafety, biological hazards, prions, routes of exposure, safe lab practice, quizzes and review",slides:58,url:"1-InfectionControl_Lecture6_Lockdown.pptx",file:"InfectionControl_Lecture6_Lockdown.pptx"},
+{id:"infection-l7",subject:"infection",part:"lectures",title:"Lecture 7: Infection Control",detail:"Superbug Seas: antimicrobial resistance, causes, food chain, environment, beta-lactams, quizzes and review",slides:54,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-ic7/InfectionControl_Lecture7_Voyage.pptx",file:"InfectionControl_Lecture7_Voyage.pptx"},
+{id:"infection-l8",subject:"infection",part:"lectures",title:"Lecture 8: Infection Control",detail:"Immunity Fest: occupational health, hazard types, vaccination programs, hepatitis B and COVID-19 vaccines, quizzes and review",slides:56,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-ic8/InfectionControl_Lecture8_Festival.pptx",file:"InfectionControl_Lecture8_Festival.pptx"},
+{id:"chem-l1",subject:"chem",part:"lectures",title:"Lecture 1: General Chemistry",detail:"Carbo Grand Prix: carbohydrates, monosaccharides, isomerism, reactions, disaccharides, quizzes and review",slides:91,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-chem1-v3/1-GeneralChemistry_Lecture1_GrandPrix.pptx",file:"GeneralChemistry_Lecture1_GrandPrix.pptx"},
+{id:"chem-l2",subject:"chem",part:"lectures",title:"Lecture 2: General Chemistry",detail:"Chain Works: alkanes, structure, naming and how to build them, quizzes and review",slides:74,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-chem2-v2/1-GeneralChemistry_Lecture2_Alkanes_ChainWorks.pptx",file:"GeneralChemistry_Lecture2_Alkanes_ChainWorks.pptx"},
+{id:"chem-l3",subject:"chem",part:"lectures",title:"Lecture 3: General Chemistry",detail:"Oasis Trek: solutions, solubility, concentration units, drills and final exam",slides:139,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-chem3-v4/1-L3_Chemistry_OasisTrek-78091371.pptx",file:"L3_Chemistry_OasisTrek.pptx"},
+{id:"chem-s1",subject:"chem",part:"section",title:"Section 1: General Chemistry",detail:"Glucosmos: carbohydrates, classification, physical properties, chemical tests and practical writing",slides:56,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-chem-s1-glucosmos-v4/1-Glucosmos_v4-9dbb0180.pptx",file:"Glucosmos_Chemistry_Section1.pptx"},
+{id:"chem-s2",subject:"chem",part:"section",title:"Section 2: General Chemistry",detail:"Identity Gate: identification of unknown organic compounds: the five initial tests, carboxylic acids and their salts, aldehydes, ketones and alcohols, quizzes and a final exam",slides:71,url:"1-IdentityGate_Sec2_cafe_style-739eb845.pptx",file:"IdentityGate_Sec2_cafe_style-739eb845.pptx"},
+{id:"chem-s3",subject:"chem",part:"section",title:"Section 3: Analytical Chemistry",detail:"The Solution Café",slides:57,url:"1-Analytical_Chemistry_Sec1_animated.pptx",file:"Analytical_Chemistry_Sec1_animated.pptx"},
+{id:"chem-s4",subject:"chem",part:"section",title:"Section 4: Analytical Chemistry",detail:"رحلة التركيز / Concentration Quest",slides:118,url:"2-2-Concentration_Quest_Deck_animated.pptx",file:"Concentration_Quest_Deck_animated.pptx"},
+{id:"chem-q1",subject:"chem",part:"questions",title:"Answer Reef",slides:55,url:"2-Answer_Reef_Chemistry_Questions_v1-9b319d98.pptx",file:"Answer_Reef_Chemistry_Questions_v1-9b319d98.pptx"},
+{id:"chem-q2",subject:"chem",part:"questions",title:"Oasis Trek: 67 MCQ Solutions",slides:78,url:"3-Solutions_67MCQ_OasisTrek-ffea689d.pptx",file:"Solutions_67MCQ_OasisTrek-ffea689d.pptx"}
+{id:"physics-l1",subject:"physics",part:"lectures",title:"Lecture 1: Basic Physics",detail:"Measurement: units and unit systems, SI base units, prefixes, dimensional analysis, conversions and significant figures",slides:109,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys1-v2/2-L1_Physics_Ch1_Measurement_v2-6c5df8d8.pptx",file:"L1_Physics_Ch1_Measurement_v2.pptx"},
+{id:"physics-l2-cf",subject:"physics",part:"lectures",title:"Lecture 2: Basic Physics",detail:"Lecture I - THERMODYNAMICS: INTRODUCTION AND BASIC CONCEPTS",slides:108,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys2-cf-v3/3-L2_Physics_CaseFiles_v3-ffe8b499.pptx",file:"L2_Physics_CaseFiles_v3.pptx"},
+{id:"physics-l3",subject:"physics",part:"lectures",title:"Lecture 3: Basic Physics",detail:"Heat",slides:93,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys3-v2/4-L3_Physics_HeatMuseum_v2-8f5b2524.pptx",file:"L3_Physics_HeatMuseum_v2.pptx"},
+{id:"physics-l4",subject:"physics",part:"lectures",title:"Lecture 4: Basic Physics",detail:"Lenses and the Oscilloscope",slides:73,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys4-prism-v2/3-L4_Physics_Prism_v2-89dba469.pptx",file:"L4_Physics_Prism_v2.pptx"},
+{id:"physics-s1",subject:"physics",part:"section",title:"Section 1: Basic Physics",detail:"Experiment 1: Specific Heat of Three Metals",slides:87,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys-s1-foundry/2-S1_Physics_Foundry_v1-9db19bfa.pptx",file:"S1_Physics_Foundry_v1.pptx"},
+{id:"physics-s2",subject:"physics",part:"section",title:"Section 2: Basic Physics",detail:"Experiment 2: Mechanical Equivalent of Heat",slides:95,url:"https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys-s2-clocktower/1-S2_Physics_ClockTower_v1-0eb4b119.pptx",file:"S2_Physics_ClockTower_v1.pptx"}
+];
+var sel="all";
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function card(f){var d=el("div","card"),b=el("div");b.appendChild(el("strong","",f.title));b.appendChild(el("div","detail",f.detail));b.appendChild(el("div","slides",f.slides+" سلايد"));d.appendChild(b);var a=el("a","btn","تحميل");a.href=f.url;a.setAttribute("download",f.file||"");d.appendChild(a);return d}
+function render(){
+ document.getElementById("nsub").textContent=SUBJECTS.length;
+ document.getElementById("nfiles").textContent=FILES.length;
+ var tabs=document.getElementById("tabs");tabs.innerHTML="";
+ [{id:"all",short:"الكل"}].concat(SUBJECTS).forEach(function(s){var b=el("button","tab",s.short);b.type="button";b.setAttribute("role","tab");b.setAttribute("aria-selected",String(sel===s.id));b.onclick=function(){sel=s.id;render()};tabs.appendChild(b)});
+ var g=document.getElementById("grid");g.innerHTML="";g.className=sel==="all"?"grid":"grid one";
+ SUBJECTS.forEach(function(s,i){
+  if(sel!=="all"&&sel!==s.id)return;
+  var items=FILES.filter(function(f){return f.subject===s.id});
+  var sec=el("section","subj"),h=el("div","head");
+  h.appendChild(el("span","num",String(i+1)));
+  var n=el("div","names");n.appendChild(el("h3","name",s.name));n.appendChild(el("div","code",s.code));h.appendChild(n);
+  h.appendChild(el("span","count",items.length?items.length+" ملف":"فاضي"));sec.appendChild(h);
+  if(s.parts){s.parts.forEach(function(p){var sub=items.filter(function(f){return f.part===p.id});var pd=el("div","part"),ph=el("div","phead");ph.appendChild(el("span","pname",p.name));ph.appendChild(el("span","count",sub.length?sub.length+" ملف":"فاضي"));pd.appendChild(ph);if(!sub.length)pd.appendChild(el("p","empty","جاهز لأول ملف."));sub.forEach(function(f){pd.appendChild(card(f))});sec.appendChild(pd)})}
+  else if(!items.length)sec.appendChild(el("p","empty","جاهز لأول ملف."));
+  else items.forEach(function(f){sec.appendChild(card(f))});
+  g.appendChild(sec)});
+}
+render();
+</script>
+</body>
+</html>
